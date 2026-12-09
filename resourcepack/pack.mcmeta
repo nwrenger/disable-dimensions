@@ -2,7 +2,7 @@
   "pack": {
     "pack_format": 69,
     "min_format": 34,
-    "max_format": [97, 1],
+    "max_format": [104, 0],
     "supported_formats": { "min_inclusive": 34, "max_inclusive": 97 },
     "description": {
       "translate": "disable_dimensions.description.resource_pack",
